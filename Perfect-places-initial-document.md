@@ -15,6 +15,7 @@
 Отличия: имеется наличие только "популярных" мест.
 * [Spotted by Locals](https://play.google.com/store/apps/details?id=com.spottedbylocals.guide)
 Отличия: из наличия Российских городов только Москва и СПБ.
+Недостатки: за гайд нужно платить.
 * [TopTripTip Russia](https://itunes.apple.com/ru/app/toptriptip-putesestvie-po/id906969274?mt=8)
 Отличия: у пользователей отсутствует возможность добавления
 новых мест, которые они также рекомендуют посетить в данном
